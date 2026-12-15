@@ -608,7 +608,7 @@
     const probe = document.createElement("canvas").getContext("2d");
     const height = Math.ceil(draw(probe, r, true, imgs));
 
-    /* 105 位角色的长图很高，用 1.5 倍渲染，既清晰又不至于动辄十几 MB */
+    /* 角色很多，长图很高，用 1.5 倍渲染，既清晰又不至于动辄十几 MB */
     const scale = 1.5;
     const canvas = document.createElement("canvas");
     canvas.width = W * scale;

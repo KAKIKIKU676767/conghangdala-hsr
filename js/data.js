@@ -5,10 +5,11 @@
      · 角色列表   https://act-api-takumi-static.mihoyo.com/common/blackboard/sr_wiki/v1/home/content/list?channel_id=18&app_sn=sr_wiki
      · 属性表     content_id=814（角色一览，含 属性/命途/星级/阵营/体型）
      · 角色详情   https://act-api-takumi-static.mihoyo.com/common/blackboard/sr_wiki/v1/content/info?content_id=...&app_sn=sr_wiki
-   抓取日期：2026-12-15，共 105 位角色。
+   抓取日期：2026-12-15，共 95 位角色。
+   角色范围：按需求，仅保留欢愉命途的开拓者（男、女两个版本）。
 
    说明：少数最新角色尚未进入《角色一览》属性表，其「体型」是按官方立绘 /
-   既有形态推断的（流萤·末光、失乡客、开拓者·终末（女）、开拓者·终末（男）、艾莲、耀嘉音）。
+   既有形态推断的（流萤·末光、失乡客、艾莲、耀嘉音）。
    头像来自官方 WIKI（源图本身为 300×300），已转为本地 WebP，放在 assets/avatars/。
    另外生成的 js/avatars.js 内嵌同一批图片，只在 file:// 直接打开时加载，用来避免
    本地文件图片污染 canvas、导致分享图无法导出。
@@ -22,7 +23,7 @@
   "shortTitle": "角色",
   "unit": "位",
   "datasetLabel": "选角色范围",
-  "intro": "105 位《崩坏：星穹铁道》角色，从星穹列车到翁法罗斯。没有标准答案，只看你愿意为谁抽卡。",
+  "intro": "95 位《崩坏：星穹铁道》角色（开拓者仅保留欢愉命途），从星穹列车到翁法罗斯。没有标准答案，只看你愿意为谁抽卡。",
   "credit": "角色头像与基础信息来自米游社《崩坏：星穹铁道》WIKI（开拓者笔记）· 数据截至 2026-12-15 · 爱好者制作的非官方工具",
   "attrs": [
     {
@@ -153,30 +154,6 @@
         "rarity": "五星",
         "faction": "无名域",
         "body": "成男"
-      }
-    },
-    {
-      "id": "8900",
-      "name": "开拓者·终末（女）",
-      "img": "assets/avatars/8900.webp",
-      "attrs": {
-        "element": "风",
-        "path": "终末",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少女"
-      }
-    },
-    {
-      "id": "8899",
-      "name": "开拓者·终末（男）",
-      "img": "assets/avatars/8899.webp",
-      "attrs": {
-        "element": "风",
-        "path": "终末",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少年"
       }
     },
     {
@@ -876,30 +853,6 @@
       }
     },
     {
-      "id": "4442",
-      "name": "开拓者·记忆（女）",
-      "img": "assets/avatars/4442.webp",
-      "attrs": {
-        "element": "冰",
-        "path": "记忆",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少女"
-      }
-    },
-    {
-      "id": "4441",
-      "name": "开拓者·记忆（男）",
-      "img": "assets/avatars/4441.webp",
-      "attrs": {
-        "element": "冰",
-        "path": "记忆",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少年"
-      }
-    },
-    {
       "id": "2675",
       "name": "翡翠",
       "img": "assets/avatars/2675.webp",
@@ -1041,78 +994,6 @@
         "rarity": "五星",
         "faction": "星穹列车",
         "body": "成女"
-      }
-    },
-    {
-      "id": "411",
-      "name": "开拓者·同谐（男）",
-      "img": "assets/avatars/411.webp",
-      "attrs": {
-        "element": "虚数",
-        "path": "同谐",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少年"
-      }
-    },
-    {
-      "id": "872",
-      "name": "开拓者·同谐（女）",
-      "img": "assets/avatars/872.webp",
-      "attrs": {
-        "element": "虚数",
-        "path": "同谐",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少女"
-      }
-    },
-    {
-      "id": "3127",
-      "name": "开拓者·存护（女）",
-      "img": "assets/avatars/3127.webp",
-      "attrs": {
-        "element": "火",
-        "path": "存护",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少女"
-      }
-    },
-    {
-      "id": "3123",
-      "name": "开拓者·存护（男）",
-      "img": "assets/avatars/3123.webp",
-      "attrs": {
-        "element": "火",
-        "path": "存护",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少年"
-      }
-    },
-    {
-      "id": "3124",
-      "name": "开拓者·毁灭（男）",
-      "img": "assets/avatars/3124.webp",
-      "attrs": {
-        "element": "物理",
-        "path": "毁灭",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少年"
-      }
-    },
-    {
-      "id": "3128",
-      "name": "开拓者·毁灭（女）",
-      "img": "assets/avatars/3128.webp",
-      "attrs": {
-        "element": "物理",
-        "path": "毁灭",
-        "rarity": "五星",
-        "faction": "星穹列车",
-        "body": "少女"
       }
     },
     {
